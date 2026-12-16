@@ -57,7 +57,19 @@ h2{font-size:20px;border-left:0;padding-left:0;margin:36px 0 12px;letter-spacing
 </style><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "도수치료 1번에 얼마가 적당? 보통 10만원, 비싼 곳은 60만원 (가격 확인·실비 청구)", "description": "도수치료 가격은 병원마다 300원부터 60만원까지 차이 납니다(정부 공개 자료 기준). 보통 가격은 10만원 선입니다. 결제 전에 우리 동네 가격 확인하는 법과 실비 청구 방법을 정리했습니다.", "dateModified": "2026-12-16", "author": {"@type": "Organization", "name": "헤이인포 편집팀"}, "mainEntityOfPage": "https://medi.heyinfo.co.kr/dosu-price/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://medi.heyinfo.co.kr/"}, {"@type": "ListItem", "position": 2, "name": "도수치료, 1번에 얼마 내면 적당할까?", "item": "https://medi.heyinfo.co.kr/dosu-price/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "도수치료 값이 왜 이렇게 차이 나요?", "acceptedAnswer": {"@type": "Answer", "text": "보험이 안 되는 치료라 병원이 값을 정하고, 치료 시간과 방식도 병원마다 다르기 때문이에요."}}]}]}</script></head><body>
 <div class="top"><div class="in"><a href="/">병원비 얼마예요</a><a class="s" href="/about/">소개</a></div></div>
 <main><div class="bc"><a href="/">홈</a></div><h1>도수치료, 1번에 얼마 내면 적당할까?</h1><div class="sum lead">같은 도수치료인데 어떤 곳은 300원, 어떤 곳은 60만원을 받아요. 보통은 10만원 선이에요. 몇 회 권하는지까지 보고 결제하세요.</div><div class="upd">최종 확인 2026-12-16 · 헤이인포 편집팀 · <a href="/editorial/">출처·수정 원칙</a></div><div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7906737250761208" data-ad-slot="3713480570" data-ad-format="auto" data-full-width-responsive="true"></ins><script>if(!window.__noad)(adsbygoogle=window.adsbygoogle||[]).push({});</script></div>
-<h2>도수치료 가격, 보통 얼마?</h2>
+<div class="kpi"><div><b>10만원</b><span>1회 보통 가격<br>(중간값)</span></div><div><b>60만원</b><span>가장 비싼<br>곳</span></div><div><b>횟수</b><span>총비용은<br>가격×횟수</span></div></div>
+<h2>내가 낸 가격, 비싼 편일까?</h2>
+<div class="calc" id="ds" style="grid-template-columns:1fr 1fr">
+<label class="fl">비교 기준<select id="dsB"><option value="100000">보통 가격(중간값) 100,000원</option></select></label>
+<label class="fl">내가 낸 1회 가격 (원)<input id="dsP" type="number" inputmode="numeric" value="100000" step="1000"></label>
+<label class="fl">받을 횟수<input id="dsN" type="number" inputmode="numeric" value="10" step="1"></label>
+</div><div class="res" id="dsO"></div>
+<script>(function(){var B=document.getElementById('dsB'),P=document.getElementById('dsP'),N=document.getElementById('dsN'),O=document.getElementById('dsO');
+function f(n){return Math.round(Math.abs(n)).toLocaleString('ko-KR')+'원'}
+function run(){var b=+B.value,p=Math.max(0,+P.value||0),n=Math.max(1,+N.value||1),d=p-b,r=b?Math.round(d/b*100):0;
+O.innerHTML='<div class="big">'+(d>0?'기준보다 <b>'+f(d)+'('+r+'%) 비싸요</b>':d<0?'기준보다 <b>'+f(d)+'('+(-r)+'%) 싸요</b>':'기준과 <b>똑같아요</b>')+'</div><p>'+n+'번 받으면 차이 '+f(d*n)+'</p>'+(d>0&&r>=30?'<p>30% 넘게 비싸다면 같은 동네 다른 병원 가격도 확인해 보세요. 아래 ‘우리 동네 가격 확인하는 법’대로 하면 5분이면 돼요.</p>':'')+'<p style="font-size:13.5px;color:#5b6573">기준 금액은 2026년 공개 비급여 가격(아래 표)이에요. 병원마다 치료 시간·부위·장비가 달라 가격이 다를 수 있어요.</p>'}
+[B,P,N].forEach(function(e){e.addEventListener('input',run)});run()})()</script>
+<div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7906737250761208" data-ad-slot="3713480570" data-ad-format="auto" data-full-width-responsive="true"></ins><script>if(!window.__noad)(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><h2>도수치료 가격, 보통 얼마?</h2>
 <div class="tw"><table>
 <tr><th>구분</th><th>금액</th></tr>
 <tr><td>보통 가격(중간값)</td><td class="n"><b>10만원</b></td></tr>
@@ -67,8 +79,8 @@ h2{font-size:20px;border-left:0;padding-left:0;margin:36px 0 12px;letter-spacing
 </table></div>
 <p>위 수치는 2025년 9월 공개 자료 기준입니다. 2026년 공개 가격(2026.9.3 공개)은 아래 방법으로 병원별로 바로 확인할 수 있습니다.</p>
 
-<div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7906737250761208" data-ad-slot="3713480570" data-ad-format="auto" data-full-width-responsive="true"></ins><script>if(!window.__noad)(adsbygoogle=window.adsbygoogle||[]).push({});</script></div><h2>2026년 최신 가격, 우리 동네 기준으로 확인</h2>
-<ol><li>‘건강e음’ 앱 또는 심평원 누리집 접속</li><li>비급여 진료비 → ‘도수치료’ 검색</li><li>시·군·구를 골라 병원별 금액을 비교합니다</li></ol>
+<h2>2026년 최신 가격, 우리 동네 기준으로 확인</h2>
+<ol class="steps"><li>‘건강e음’ 앱 또는 심평원 누리집 접속</li><li>비급여 진료비 → ‘도수치료’ 검색</li><li>시·군·구를 골라 병원별 금액을 비교합니다</li></ol>
 <div class="warn">1회 가격만 보지 말고 <b>몇 회 권하는지</b>를 꼭 물어보세요. 총비용은 회당 가격 × 횟수입니다.</div>
 
 <h2>실비보험 있으면 돌려받으세요</h2>
