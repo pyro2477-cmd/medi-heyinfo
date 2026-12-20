@@ -1,3 +1,5 @@
 User-agent: *
 Allow: /
 Sitemap: https://medi.heyinfo.co.kr/sitemap.xml
+
+#DaumWebMasterTool:5b4e7d6d57630f2a058d4c29cb1c08cd608bd9d39525ee74c0af3e7b6cbbef16:ubzIveTGtsxhBV8rQHuYmA==
